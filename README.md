@@ -1,2 +1,3 @@
-# SMGW_transmission_simulator_v01
-SMGW and mMe flow animation for energy 
+# iMSys Visualisierung
+
+Siehe Chat für vollständige Beschreibung.
